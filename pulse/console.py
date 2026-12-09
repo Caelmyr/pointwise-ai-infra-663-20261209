@@ -35,6 +35,12 @@ class Console:
             if self.session is not None:
                 reply['revision']=self.session.revision
             return reply
+        except Exception as error:
+            # Never let one surprising request tear down the continuous stream.
+            reply={'error':'internal_error','message':f'{type(error).__name__}: {error}'}
+            if self.session is not None:
+                reply['revision']=self.session.revision
+            return reply
 
     def open(self,request):
         q=fields(request,('op','ticks','magnitudes','energy'),('areas',))
