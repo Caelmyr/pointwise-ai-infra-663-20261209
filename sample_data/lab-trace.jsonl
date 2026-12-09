@@ -1,0 +1,8 @@
+{"op":"open","ticks":[0,2,5,7,9],"magnitudes":[0,3,2,1,0],"energy":["6","7","2","2/3"],"areas":[[0,4,"9/2"]]}
+{"op":"inspect"}
+{"op":"export","start":1,"stop":3}
+{"op":"add_areas","areas":[[0,4,"9/2"]]}
+{"op":"probe","times":[0,"5/2",5,9]}
+{"op":"compare","first":0,"second":2,"start":0,"stop":4}
+{"op":"area","revision":1,"start":0,"stop":4}
+{"op":"close"}
